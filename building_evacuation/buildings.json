@@ -1,0 +1,32 @@
+{
+  "nodes": [
+    { "id": "R1",  "type": "room",     "label": "Office 101" },
+    { "id": "R2",  "type": "room",     "label": "Office 102" },
+    { "id": "R3",  "type": "room",     "label": "Conference A" },
+    { "id": "C1",  "type": "corridor", "label": "Corridor 1F-North" },
+    { "id": "C2",  "type": "corridor", "label": "Corridor 1F-South" },
+    { "id": "S1",  "type": "stairs",   "label": "Stairwell A" },
+    { "id": "S2",  "type": "stairs",   "label": "Stairwell B" },
+    { "id": "R4",  "type": "room",     "label": "Office 201" },
+    { "id": "R5",  "type": "room",     "label": "Office 202" },
+    { "id": "C3",  "type": "corridor", "label": "Corridor 2F-North" },
+    { "id": "E1",  "type": "exit",     "label": "Main Exit" },
+    { "id": "E2",  "type": "exit",     "label": "Emergency Exit North" },
+    { "id": "E3",  "type": "exit",     "label": "Emergency Exit South" }
+  ],
+  "edges": [
+    { "from": "R1", "to": "C1", "length": 5,  "status": "open" },
+    { "from": "R2", "to": "C1", "length": 7,  "status": "open" },
+    { "from": "R3", "to": "C2", "length": 4,  "status": "open" },
+    { "from": "C1", "to": "C2", "length": 10, "status": "open" },
+    { "from": "C1", "to": "S1", "length": 6,  "status": "open" },
+    { "from": "C2", "to": "S2", "length": 8,  "status": "blocked" },
+    { "from": "C2", "to": "E3", "length": 3,  "status": "open" },
+    { "from": "S1", "to": "C3", "length": 5,  "status": "open" },
+    { "from": "S1", "to": "E1", "length": 12, "status": "open" },
+    { "from": "S2", "to": "E1", "length": 9,  "status": "open" },
+    { "from": "C3", "to": "R4", "length": 4,  "status": "open" },
+    { "from": "C3", "to": "R5", "length": 6,  "status": "open" },
+    { "from": "C3", "to": "E2", "length": 5,  "status": "open" }
+  ]
+}
